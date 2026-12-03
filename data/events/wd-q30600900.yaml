@@ -12,14 +12,13 @@ start:
 precision: day
 categories:
   - war
-  - politics
 regions:
   - south-asia
-importance: 1
+importance: 2
 wikidata: Q30600900
 locations:
   - place: wd-q2672955
     role: primary
 wikipedia:
   en: Battle of Sirhind (1555)
-importHash: 706a31185634
+importHash: feebf36e8e69

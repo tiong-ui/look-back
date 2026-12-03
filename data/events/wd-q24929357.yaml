@@ -1,0 +1,25 @@
+id: wd-q24929357
+title:
+  zh-TW: 1505年羅木斯塘地震
+  en: 1505 Lo Mustang earthquake
+summary:
+  zh-TW: 1505 catastrophic earthquake centered in northern Nepal
+  en: 1505 catastrophic earthquake centered in northern Nepal
+start:
+  year: 1505
+  month: 6
+  day: 16
+precision: day
+categories:
+  - disaster
+regions:
+  - south-asia
+importance: 1
+wikidata: Q24929357
+locations:
+  - place: wd-q24929357-site
+    role: primary
+wikipedia:
+  en: 1505 Lo Mustang earthquake
+  zh: 1505年罗木斯塘地震
+importHash: b70bc3f8243d

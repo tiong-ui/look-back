@@ -4,7 +4,7 @@ title:
   en: Fall of Phnom Penh
 summary:
   zh-TW: 紅色高棉在1975年攻陷金邊的事件
-  en: fall of Cambodian capital
+  en: the capture of Phnom Penh by the Khmer Rouge on 17 April 1975, ending the Cambodian Civil War
 start:
   year: 1975
   month: 4
@@ -12,7 +12,6 @@ start:
 precision: day
 categories:
   - war
-  - politics
 regions:
   - southeast-asia
 importance: 2
@@ -23,4 +22,4 @@ locations:
 wikipedia:
   en: Fall of Phnom Penh
   zh: 金邊陷落
-importHash: 01d6ab3ed50d
+importHash: f824d61179a1

@@ -6,7 +6,7 @@ summary:
   zh-TW: 江戶幕府與美國締結之不平等條約
   en: treaty
 start:
-  year: 1864
+  year: 1854
   month: 3
   day: 31
 precision: day
@@ -22,4 +22,4 @@ locations:
 wikipedia:
   en: Convention of Kanagawa
   zh: 神奈川條約
-importHash: b9534a0336b2
+importHash: 80a140b96c92

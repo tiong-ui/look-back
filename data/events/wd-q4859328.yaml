@@ -1,0 +1,27 @@
+id: wd-q4859328
+title:
+  zh-TW: Jeam-ri massacre
+  en: Jeam-ri massacre
+summary:
+  zh-TW: Mass murder in Korea in 1919
+  en: Mass murder in Korea in 1919
+start:
+  year: 1919
+  month: 4
+  day: 15
+precision: day
+categories:
+  - war
+  - democracy
+regions:
+  - korea
+importance: 1
+wikidata: Q4859328
+locations:
+  - place: wd-q4859328-site
+    role: primary
+  - place: wd-q12624769
+    role: secondary
+wikipedia:
+  en: Jeam-ri massacre
+importHash: 45d69c3273bd

@@ -14,7 +14,7 @@ categories:
   - disaster
 regions:
   - asia
-importance: 1
+importance: 2
 wikidata: Q3274126
 locations:
   - place: wd-q3274126-site
@@ -24,4 +24,4 @@ locations:
 wikipedia:
   en: 2007 Kuril Islands earthquake
   zh: 2007年千島群島地震
-importHash: 147e52ae543e
+importHash: e8fad79ba09b

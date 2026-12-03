@@ -12,7 +12,7 @@ categories:
   - diplomacy
 regions:
   - china
-importance: 1
+importance: 2
 wikidata: Q4568929
 locations:
   - place: wd-q16572
@@ -20,4 +20,4 @@ locations:
 wikipedia:
   en: Treaty of Canton
   zh: 中瑞挪廣州和約貿易章程
-importHash: 3cd491fd88b7
+importHash: 6d07bddddc05

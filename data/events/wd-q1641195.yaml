@@ -22,11 +22,11 @@ regions:
 importance: 2
 wikidata: Q1641195
 locations:
-  - place: wd-q36399
-    role: primary
   - place: wd-q36167
+    role: primary
+  - place: wd-q36399
     role: secondary
 wikipedia:
   en: Massacre at Huế
   zh: 戊申順化屠殺
-importHash: 9217a4790156
+importHash: a7f8d80c0d26

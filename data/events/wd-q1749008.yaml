@@ -11,7 +11,7 @@ start:
   day: 23
 precision: day
 categories:
-  - politics
+  - war
 regions:
   - southeast-asia
 importance: 1
@@ -21,4 +21,4 @@ locations:
     role: primary
 wikipedia:
   en: Battle of Sittang Bridge
-importHash: 26a2c4abb3db
+importHash: 7797e35f5fe8

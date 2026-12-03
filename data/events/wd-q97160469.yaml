@@ -21,11 +21,11 @@ regions:
 importance: 2
 wikidata: Q97160469
 locations:
-  - place: wd-q4454
-    role: primary
   - place: wd-q7788
+    role: primary
+  - place: wd-q4454
     role: secondary
 wikipedia:
   en: 2020–2021 Khabarovsk Krai protests
   zh: 2020—2021年哈巴羅夫斯克邊疆區示威
-importHash: 6af7176edc42
+importHash: cf95187fe483

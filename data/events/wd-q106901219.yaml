@@ -21,11 +21,11 @@ wikidata: Q106901219
 locations:
   - place: wd-q1326230
     role: primary
-  - place: wd-q1490
-    role: secondary
   - place: wd-q7842
+    role: secondary
+  - place: wd-q1490
     role: secondary
 wikipedia:
   en: 1968–1969 Japanese university protests
   zh: 1968年至1969年日本大学抗议活动
-importHash: a401109432ca
+importHash: 4088246fc9d5

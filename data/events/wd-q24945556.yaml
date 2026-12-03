@@ -1,0 +1,23 @@
+id: wd-q24945556
+title:
+  zh-TW: Siege of Angkor
+  en: Siege of Angkor
+summary:
+  zh-TW: 1431 fall of the Khmer Empire to the Kingdom of Ayutthaya
+  en: 1431 fall of the Khmer Empire to the Kingdom of Ayutthaya
+start:
+  year: 1431
+precision: year
+categories:
+  - war
+  - democracy
+regions:
+  - southeast-asia
+importance: 1
+wikidata: Q24945556
+locations:
+  - place: wd-q163607
+    role: primary
+wikipedia:
+  en: Fall of Angkor
+importHash: b18cb37c0631

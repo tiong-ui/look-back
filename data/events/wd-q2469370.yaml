@@ -12,17 +12,14 @@ start:
 precision: day
 categories:
   - war
-  - politics
 regions:
   - china
 importance: 2
 wikidata: Q2469370
 locations:
-  - place: wd-q2469370-site
-    role: primary
   - place: wd-q326917
-    role: secondary
+    role: primary
 wikipedia:
   en: Battle of Motien Pass
   zh: 摩天嶺之戰
-importHash: 03ed284dc8da
+importHash: 6fde7ffec7bb
