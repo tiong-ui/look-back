@@ -1,0 +1,28 @@
+id: wd-q4231824
+title:
+  zh-TW: 吉大港山區衝突
+  en: Chittagong Hill Tracts Conflict
+summary:
+  zh-TW: conflict between the Bangladeshi government and tribal insurgents
+  en: conflict between the Bangladeshi government and tribal insurgents
+start:
+  year: 1997
+  month: 12
+  day: 2
+precision: day
+categories:
+  - war
+  - politics
+regions:
+  - china
+importance: 2
+wikidata: Q4231824
+locations:
+  - place: wd-q4231824-site
+    role: primary
+  - place: wd-q1074977
+    role: secondary
+wikipedia:
+  en: Chittagong Hill Tracts conflict
+  zh: 吉大港山區衝突
+importHash: 8faccccf15ee

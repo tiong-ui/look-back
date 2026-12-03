@@ -1,0 +1,29 @@
+id: wd-q120262092
+title:
+  zh-TW: Meerut mutiny
+  en: Meerut mutiny
+summary:
+  zh-TW: 1857 mutiny
+  en: 1857 mutiny
+start:
+  year: 1857
+  month: 5
+  day: 10
+end:
+  year: 1857
+  month: 5
+  day: 11
+precision: day
+categories:
+  - war
+  - politics
+regions:
+  - south-asia
+importance: 1
+wikidata: Q120262092
+locations:
+  - place: wd-q200237
+    role: primary
+wikipedia:
+  en: Meerut mutiny
+importHash: c4aa9ac2c8d2

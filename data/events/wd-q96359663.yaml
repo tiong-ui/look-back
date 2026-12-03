@@ -1,0 +1,25 @@
+id: wd-q96359663
+title:
+  zh-TW: 瓊山地震
+  en: 1605 Guangdong earthquake
+summary:
+  zh-TW: 1605年瓊山的地震
+  en: Significant earthquake Guangdong province China 13 July 1605
+start:
+  year: 1605
+  month: 7
+  day: 13
+precision: day
+categories:
+  - disaster
+regions:
+  - southeast-asia
+importance: 1
+wikidata: Q96359663
+locations:
+  - place: wd-q96359663-site
+    role: primary
+wikipedia:
+  en: 1605 Guangdong earthquake
+  zh: 瓊山地震
+importHash: 5ea82ed5006e

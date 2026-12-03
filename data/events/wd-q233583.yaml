@@ -20,9 +20,9 @@ regions:
 importance: 4
 wikidata: Q233583
 locations:
-  - place: wd-q37211
-    role: primary
   - place: wd-q1437
+    role: primary
+  - place: wd-q37211
     role: secondary
   - place: wd-q43100
     role: secondary
@@ -32,4 +32,4 @@ relations:
 wikipedia:
   en: India–Pakistan war of 1965
   zh: 第二次印巴战争
-importHash: a47f7982530b
+importHash: 060bf9f9ed43

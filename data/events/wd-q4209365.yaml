@@ -1,0 +1,22 @@
+id: wd-q4209365
+title:
+  zh-TW: 巴生戰爭
+  en: Klang War
+summary:
+  zh-TW: 1867–1874 conflicts in the Malay state of Selangor
+  en: 1867–1874 conflicts in the Malay state of Selangor
+start:
+  year: 1867
+precision: year
+categories:
+  - war
+regions:
+  - southeast-asia
+importance: 1
+wikidata: Q4209365
+locations:
+  - place: wd-q189710
+    role: primary
+wikipedia:
+  en: Klang War
+importHash: e6a511c1a194

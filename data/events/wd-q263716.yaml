@@ -16,13 +16,13 @@ regions:
 importance: 2
 wikidata: Q263716
 locations:
-  - place: wd-q43684
-    role: primary
-  - place: wd-q43407
-    role: secondary
   - place: wd-q80290
+    role: primary
+  - place: wd-q43684
+    role: secondary
+  - place: wd-q43407
     role: secondary
 wikipedia:
   en: Eight Trigrams uprising of 1813
   zh: 癸酉之变
-importHash: 2545e99498c0
+importHash: 19147060a2a3

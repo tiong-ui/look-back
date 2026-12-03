@@ -1,0 +1,23 @@
+id: wd-q2765370
+title:
+  zh-TW: 1750年拉薩騷亂
+  en: Lhasa riot of 1750
+summary:
+  zh-TW: 1750 uprising against Qing rule in Lhasa, Tibet
+  en: 1750 uprising against Qing rule in Lhasa, Tibet
+start:
+  year: 1750
+precision: year
+categories:
+  - war
+  - politics
+regions:
+  - south-asia
+importance: 1
+wikidata: Q2765370
+locations:
+  - place: wd-q5869
+    role: primary
+wikipedia:
+  en: Lhasa riot of 1750
+importHash: 69fdc707be2b

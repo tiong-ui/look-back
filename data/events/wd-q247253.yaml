@@ -16,10 +16,8 @@ end:
 precision: day
 categories:
   - war
-  - politics
 regions:
   - southeast-asia
-  - korea
 importance: 3
 wikidata: Q247253
 locations:
@@ -27,12 +25,10 @@ locations:
     role: primary
   - place: wd-q1924264
     role: secondary
-  - place: wd-q50203
-    role: secondary
 relations:
   - event: wd-q8740
     type: part_of
 wikipedia:
   en: Siege of Khe Sanh
   zh: 溪生战役
-importHash: 0a4857656407
+importHash: 1cbfd8ef454d

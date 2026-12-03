@@ -15,7 +15,7 @@ end:
   day: 12
 precision: day
 categories:
-  - politics
+  - war
 regions:
   - korea
 importance: 1
@@ -24,5 +24,6 @@ locations:
   - place: wd-q52051
     role: primary
 wikipedia:
+  en: Battle of Tsushima (1274)
   zh: 对马之战 (1274年)
-importHash: f730b925a17f
+importHash: 842a3c751fd7

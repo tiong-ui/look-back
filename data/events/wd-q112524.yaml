@@ -1,9 +1,9 @@
 id: wd-q112524
 title:
-  zh-TW: 紅巾軍
+  zh-TW: 紅巾起義
   en: Red Turban Rebellion
 summary:
-  zh-TW: 元朝末年起義軍
+  zh-TW: Revolt against the Yuan dynasty in China (1351–1368)
   en: Revolt against the Yuan dynasty in China (1351–1368)
 start:
   year: 1351
@@ -28,4 +28,4 @@ relations:
 wikipedia:
   en: Red Turban Rebellions
   zh: 紅巾軍
-importHash: 3395a5142f54
+importHash: 8c949ccad9c8

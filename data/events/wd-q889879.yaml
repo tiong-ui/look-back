@@ -19,11 +19,11 @@ wikidata: Q889879
 locations:
   - place: wd-q889879-site
     role: primary
-  - place: wd-q47974
-    role: secondary
   - place: wd-q42392
+    role: secondary
+  - place: wd-q47974
     role: secondary
 wikipedia:
   en: Dungan Revolt (1862–1877)
   zh: 同治陕甘回乱
-importHash: dbac18cb957d
+importHash: 3ca1b8283e7a

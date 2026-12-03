@@ -15,7 +15,7 @@ end:
   day: 10
 precision: day
 categories:
-  - politics
+  - war
 regions:
   - china
 importance: 1
@@ -29,4 +29,4 @@ relations:
 wikipedia:
   en: Battle of Ningyuan
   zh: 宁远之战
-importHash: 064f31372d74
+importHash: 84d7aea50741

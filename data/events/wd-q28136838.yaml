@@ -17,12 +17,16 @@ categories:
   - politics
 regions:
   - southeast-asia
-importance: 1
+importance: 2
 wikidata: Q28136838
 locations:
-  - place: wd-q3757
+  - place: wd-q3557
     role: primary
+  - place: wd-q3586
+    role: secondary
+  - place: wd-q3757
+    role: secondary
 wikipedia:
   en: Trunajaya rebellion
   zh: 杜鲁诺佐约起义
-importHash: b03d0bd98a99
+importHash: 6f5e371343b5

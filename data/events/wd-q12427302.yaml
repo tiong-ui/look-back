@@ -12,10 +12,9 @@ start:
 precision: day
 categories:
   - war
-  - politics
 regions:
   - south-asia
-importance: 1
+importance: 2
 wikidata: Q12427302
 locations:
   - place: wd-q11913632
@@ -23,4 +22,4 @@ locations:
 wikipedia:
   en: Battle of Chausa
   zh: 楚烏薩戰役
-importHash: 4442a3cb2d8e
+importHash: faa220b6c50d
